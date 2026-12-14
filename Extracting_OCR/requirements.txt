@@ -1,0 +1,9 @@
+surya-ocr==0.17.1
+pypdfium2==4.30.0
+pillow>=10.2,<11
+numpy>=1.26,<3
+pandas>=2.0
+openpyxl>=3.1
+jupyterlab
+ipykernel
+ipywidgets
